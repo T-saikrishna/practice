@@ -1,0 +1,4 @@
+Relational Model: Data is organized into tables, where each table represents an entity (e.g., customers, products). Rows in a table represent individual records or instances of that entity, and columns represent attributes of the entity.
+Data Definition Language (DDL): Creating, modifying, and deleting database objects like tables, indexes, and views (e.g., CREATE TABLE, ALTER TABLE, DROP TABLE).
+Data Manipulation Language (DML): Inserting, updating, deleting, and retrieving data within tables (e.g., INSERT INTO, UPDATE, DELETE FROM, SELECT).
+Data Control Language (DCL): Managing user permissions and access control (e.g., GRANT, REVOKE).
