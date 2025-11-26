@@ -1,0 +1,1 @@
+A fundamental Java program typically begins with a class definition and includes a main method, which serves as the entry point for program execution. The System.out.println() method is commonly used to display output to the console.
